@@ -1,0 +1,3 @@
+SplitBill und sein Entwickler nehmen Ihre Privatsphäre sehr ernst. Abgesehen von den Informationen, die Apple Entwicklern zur Verfügung stellt und von denen Sie selbst entscheiden können ob sie geteilt werden, verwendet SplitBill keine Analyse- oder Werbe-Frameworks von Dritten. SplitBill speichert keine Informationen über Sie und hat kein Interesse daran, dies zu tun. 
+​
+SplitBill sammelt, übermittelt, verteilt oder verkauft Ihre Daten nicht.
